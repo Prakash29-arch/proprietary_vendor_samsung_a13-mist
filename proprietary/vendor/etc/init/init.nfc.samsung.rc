@@ -1,0 +1,18 @@
+on late-init
+# PVDD enable
+    write /sys/class/nfc_sec/pvdd "1"
+
+on post-fs-data
+    write /sys/class/nfc_sec/pvdd "2"
+# NFC KEY
+    mkdir /data/vendor/nfc 0770 nfc nfc
+
+on boot
+    write /sys/class/nfc_sec/pvdd "3"
+# NFC driver permission
+    chmod 0660 /dev/pn547
+    chown nfc nfc /dev/pn547
+
+# For NFC hardware SKU
+on boot && property:ro.boot.nfc.feature.chipname=*
+    setprop ro.vendor.nfc.feature.chipname ${ro.boot.nfc.feature.chipname}
