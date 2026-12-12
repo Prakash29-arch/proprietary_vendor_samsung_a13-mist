@@ -4788,27 +4788,17 @@ cc_prebuilt_binary {
     soc_specific: true,
 }
 cc_prebuilt_binary {
-    name: "rild_a13",
-    stem: "rild",
-    overrides: ["rild"],
+    name: "rild",
     owner: "samsung",
     target: {
         android_arm64: {
             srcs: [
                 "proprietary/vendor/bin/hw/rild",
             ],
-            shared_libs: [
-                "libcutils",
-                "liblog",
-                "libril_sem",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
         },
     },
     compile_multilib: "64",
+    check_elf_files: false,
     strip: {
         none: true,
     },
