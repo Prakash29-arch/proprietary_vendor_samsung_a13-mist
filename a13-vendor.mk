@@ -244,7 +244,6 @@ PRODUCT_PACKAGES += \
     vendor.samsung.hardware.bluetooth.audio-V2-ndk \
     vendor.samsung.hardware.bluetooth.audio-impl \
     vendor.samsung.hardware.thermal@1.0 \
-    fingerprint.default \
     libbauthserver \
     libbauthtzcommon \
     nfc_nci_nxpsn \
