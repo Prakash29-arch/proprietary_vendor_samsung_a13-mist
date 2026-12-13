@@ -94,7 +94,6 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/a13/proprietary/vendor/firmware/is_rta.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/is_rta.bin \
     vendor/samsung/a13/proprietary/vendor/firmware/listenbackeffect.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/listenbackeffect.bin \
     vendor/samsung/a13/proprietary/vendor/firmware/mfc_fw.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/mfc_fw.bin \
-    vendor/samsung/a13/proprietary/vendor/firmware/nfc/libpn557_fw.so:$(TARGET_COPY_OUT_VENDOR)/firmware/nfc/libpn557_fw.so \
     vendor/samsung/a13/proprietary/vendor/firmware/nt36672_a14_csot.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/nt36672_a14_csot.bin \
     vendor/samsung/a13/proprietary/vendor/firmware/nt36672_a14_csot_mp.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/nt36672_a14_csot_mp.bin \
     vendor/samsung/a13/proprietary/vendor/firmware/nt36672_a14_tianma.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/nt36672_a14_tianma.bin \
@@ -246,7 +245,6 @@ PRODUCT_PACKAGES += \
     vendor.samsung.hardware.thermal@1.0 \
     libbauthserver \
     libbauthtzcommon \
-    nfc_nci_nxpsn \
     android.hardware.gnss@2.1-impl_stock \
     camera.unihal.default \
     libsecaudiohal_aidl \
