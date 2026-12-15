@@ -2,14 +2,7 @@ on early-init
     mkdir /mnt/vendor/efs 0771 radio system
     mkdir /mnt/vendor/cpefs 0771 radio system
     mkdir /mnt/vendor/persist 0771 system system
-    mount debugfs /sys/kernel/debug /sys/kernel/debug
-
-    # Input Booster
-
 on init
-
-    # Support legacy paths
-
     symlink /dev/block/platform/12100000.dwmmc0/by-name/steady /dev/block/steady
     symlink /dev/block/platform/12100000.dwmmc0/by-name/persistent /dev/block/persistent
     symlink /dev/block/platform/12100000.dwmmc0/by-name/param /dev/block/param
@@ -254,13 +247,6 @@ on post-fs-data
 
 on boot
     write /proc/sys/vm/min_free_order_shift 4
-
-    restorecon_recursive /sys/kernel/debug
-
-    # Allow to access debugfs for system:system
-    chmod 0755 /sys/kernel/debug
-    chown system system /sys/kernel/debug
-
     # LPM Info
     chown system system /efs/lpm_info.log
     chmod 0660 /efs/lpm_info.log
