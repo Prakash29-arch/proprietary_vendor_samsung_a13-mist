@@ -76,7 +76,6 @@ PRODUCT_PACKAGES += \
     libsynaFpSensorTestNwd \
     libwrappergps \
     sensors.inputvirtual \
-    lib_SoundAlive_play_plus_ver400 \
     libbauthserver \
     libbauthtzcommon \
     libSemDataProps \
