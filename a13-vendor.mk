@@ -6,79 +6,22 @@ PRODUCT_SOONG_NAMESPACES += \
     vendor/samsung/a13
 
 PRODUCT_COPY_FILES += \
-    vendor/samsung/a13/proprietary/vendor/etc/init/samsung.software.media.c2@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/samsung.software.media.c2@1.0-service.rc \
-    vendor/samsung/a13/proprietary/vendor/etc/media_codecs_dolby_audio.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_codecs_dolby_audio.xml \
-    vendor/samsung/a13/proprietary/vendor/etc/seccomp_policy/samsung.software.media.c2-base-policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/samsung.software.media.c2-base-policy \
-    vendor/samsung/a13/proprietary/vendor/etc/seccomp_policy/samsung.software.media.c2-ext-policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/samsung.software.media.c2-ext-policy \
-    vendor/samsung/a13/proprietary/vendor/etc/aidl/le_audio/aidl_audio_set_configurations.json:$(TARGET_COPY_OUT_VENDOR)/etc/aidl/le_audio/aidl_audio_set_configurations.json \
-    vendor/samsung/a13/proprietary/vendor/etc/aidl/le_audio/aidl_audio_set_scenarios.json:$(TARGET_COPY_OUT_VENDOR)/etc/aidl/le_audio/aidl_audio_set_scenarios.json \
-    vendor/samsung/a13/proprietary/vendor/etc/audio_board_info.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_board_info.xml \
-    vendor/samsung/a13/proprietary/vendor/etc/SoundBoosterParam.txt:$(TARGET_COPY_OUT_VENDOR)/etc/SoundBoosterParam.txt \
-    vendor/samsung/a13/proprietary/vendor/etc/beauty/settings.dat:$(TARGET_COPY_OUT_VENDOR)/etc/beauty/settings.dat \
-    vendor/samsung/a13/proprietary/vendor/etc/bluetooth/bt_did.conf:$(TARGET_COPY_OUT_VENDOR)/etc/bluetooth/bt_did.conf \
-    vendor/samsung/a13/proprietary/vendor/etc/dolby/dax-default.xml:$(TARGET_COPY_OUT_VENDOR)/etc/dolby/dax-default.xml \
     vendor/samsung/a13/proprietary/vendor/etc/floating_feature.xml:$(TARGET_COPY_OUT_VENDOR)/etc/floating_feature.xml \
-    vendor/samsung/a13/proprietary/vendor/etc/gnss/ca.pem:$(TARGET_COPY_OUT_VENDOR)/etc/gnss/ca.pem \
-    vendor/samsung/a13/proprietary/vendor/etc/gnss/gps.cfg:$(TARGET_COPY_OUT_VENDOR)/etc/gnss/gps.cfg \
-    vendor/samsung/a13/proprietary/vendor/etc/gnss/gps.debug.cfg:$(TARGET_COPY_OUT_VENDOR)/etc/gnss/gps.debug.cfg \
-    vendor/samsung/a13/proprietary/vendor/etc/gps_debug.conf:$(TARGET_COPY_OUT_VENDOR)/etc/gps_debug.conf \
     vendor/samsung/a13/proprietary/vendor/etc/init/android.hardware.security.keymint-service.samsung.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.security.keymint-service.samsung.rc \
-    vendor/samsung/a13/proprietary/vendor/etc/init/camera.unihal.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/camera.unihal.rc \
     vendor/samsung/a13/proprietary/vendor/etc/init/init.fingerprint.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.fingerprint.rc \
     vendor/samsung/a13/proprietary/vendor/etc/init/init.nfc.samsung.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.nfc.samsung.rc \
     vendor/samsung/a13/proprietary/vendor/etc/init/init.s5e3830.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.s5e3830.rc \
-    vendor/samsung/a13/proprietary/vendor/etc/init/init.sensorhub.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.sensorhub.rc \
-    vendor/samsung/a13/proprietary/vendor/etc/init/init.vendor.onebinary.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.vendor.onebinary.rc \
-    vendor/samsung/a13/proprietary/vendor/etc/init/init.vendor.sysfw.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.vendor.sysfw.rc \
-    vendor/samsung/a13/proprietary/vendor/etc/init/secaudiohalaidl.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/secaudiohalaidl.rc \
-    vendor/samsung/a13/proprietary/vendor/etc/init/teegris.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/teegris.rc \
-    vendor/samsung/a13/proprietary/vendor/etc/init/vendor.samsung.hardware.camera.provider-service_64.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.samsung.hardware.camera.provider-service_64.rc \
-    vendor/samsung/a13/proprietary/vendor/etc/init/vendor.samsung.hardware.security.fkeymaster-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.samsung.hardware.security.fkeymaster-service.rc \
-    vendor/samsung/a13/proprietary/vendor/etc/init/vendor.samsung.hardware.security.widevine.keyprov-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.samsung.hardware.security.widevine.keyprov-service.rc \
     vendor/samsung/a13/proprietary/vendor/etc/init/vendor.samsung.rilchip.slsi.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.samsung.rilchip.slsi.rc \
     vendor/samsung/a13/proprietary/vendor/etc/init/wifi.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/wifi.rc \
-    vendor/samsung/a13/proprietary/vendor/etc/init/wifi_slsi_850.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/wifi_slsi_850.rc \
     vendor/samsung/a13/proprietary/vendor/etc/libnfc-nxp.conf:$(TARGET_COPY_OUT_VENDOR)/etc/libnfc-nxp.conf \
-    vendor/samsung/a13/proprietary/vendor/etc/locale/plmn_delta_eng.bin:$(TARGET_COPY_OUT_VENDOR)/etc/locale/plmn_delta_eng.bin \
-    vendor/samsung/a13/proprietary/vendor/etc/locale/plmn_delta_zh-rCN.bin:$(TARGET_COPY_OUT_VENDOR)/etc/locale/plmn_delta_zh-rCN.bin \
-    vendor/samsung/a13/proprietary/vendor/etc/locale/plmn_delta_zh-rHK.bin:$(TARGET_COPY_OUT_VENDOR)/etc/locale/plmn_delta_zh-rHK.bin \
-    vendor/samsung/a13/proprietary/vendor/etc/locale/plmn_delta_zh-rTW.bin:$(TARGET_COPY_OUT_VENDOR)/etc/locale/plmn_delta_zh-rTW.bin \
     vendor/samsung/a13/proprietary/vendor/etc/mixer_paths.xml:$(TARGET_COPY_OUT_VENDOR)/etc/mixer_paths.xml \
-    vendor/samsung/a13/proprietary/vendor/etc/mtu-conf.xml:$(TARGET_COPY_OUT_VENDOR)/etc/mtu-conf.xml \
-    vendor/samsung/a13/proprietary/vendor/etc/mvno_list.xml:$(TARGET_COPY_OUT_VENDOR)/etc/mvno_list.xml \
     vendor/samsung/a13/proprietary/vendor/etc/nfc/libnfc-nxp_RF.conf:$(TARGET_COPY_OUT_VENDOR)/etc/nfc/libnfc-nxp_RF.conf \
-    vendor/samsung/a13/proprietary/vendor/etc/pdpcnt-conf.xml:$(TARGET_COPY_OUT_VENDOR)/etc/pdpcnt-conf.xml \
-    vendor/samsung/a13/proprietary/vendor/etc/permissions/vendor.samsung.hardware.telephony.cdma_excluded.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/vendor.samsung.hardware.telephony.cdma_excluded.xml \
-    vendor/samsung/a13/proprietary/vendor/etc/permissions/vendor.samsung.hardware.telephony.gsm.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/vendor.samsung.hardware.telephony.gsm.xml \
-    vendor/samsung/a13/proprietary/vendor/etc/plmn_delta.bin:$(TARGET_COPY_OUT_VENDOR)/etc/plmn_delta.bin \
-    vendor/samsung/a13/proprietary/vendor/etc/plmn_delta_attaio.bin:$(TARGET_COPY_OUT_VENDOR)/etc/plmn_delta_attaio.bin \
-    vendor/samsung/a13/proprietary/vendor/etc/plmn_delta_hktw.bin:$(TARGET_COPY_OUT_VENDOR)/etc/plmn_delta_hktw.bin \
-    vendor/samsung/a13/proprietary/vendor/etc/plmn_delta_ltn.bin:$(TARGET_COPY_OUT_VENDOR)/etc/plmn_delta_ltn.bin \
-    vendor/samsung/a13/proprietary/vendor/etc/plmn_delta_usagsm.bin:$(TARGET_COPY_OUT_VENDOR)/etc/plmn_delta_usagsm.bin \
-    vendor/samsung/a13/proprietary/vendor/etc/plmn_se13_prebuilt.bin:$(TARGET_COPY_OUT_VENDOR)/etc/plmn_se13_prebuilt.bin \
     vendor/samsung/a13/proprietary/vendor/etc/sensors/hals.conf:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/hals.conf \
-    vendor/samsung/a13/proprietary/vendor/etc/str/str_preference_data.dat:$(TARGET_COPY_OUT_VENDOR)/etc/str/str_preference_data.dat \
-    vendor/samsung/a13/proprietary/vendor/etc/sysconfig/vendor-apex-allowlist.xml:$(TARGET_COPY_OUT_VENDOR)/etc/sysconfig/vendor-apex-allowlist.xml \
     vendor/samsung/a13/proprietary/vendor/etc/ueventd.rc:$(TARGET_COPY_OUT_VENDOR)/etc/ueventd.rc \
-    vendor/samsung/a13/proprietary/vendor/etc/wifi/indoorchannel.info:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/indoorchannel.info \
-    vendor/samsung/a13/proprietary/vendor/etc/wifi/p2p_supplicant_overlay.conf:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/p2p_supplicant_overlay.conf \
-    vendor/samsung/a13/proprietary/vendor/etc/wifi/wpa_supplicant_overlay.conf:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/wpa_supplicant_overlay.conf \
-    vendor/samsung/a13/proprietary/vendor/firmware/APDV_AUDIO_SLSI.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/APDV_AUDIO_SLSI.bin \
-    vendor/samsung/a13/proprietary/vendor/firmware/APMS_AUDIO_SLSI.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/APMS_AUDIO_SLSI.bin \
-    vendor/samsung/a13/proprietary/vendor/firmware/AP_AUDIO_SLSI.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/AP_AUDIO_SLSI.bin \
-    vendor/samsung/a13/proprietary/vendor/firmware/MCD_NACHO_slog.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/MCD_NACHO_slog.bin \
     vendor/samsung/a13/proprietary/vendor/firmware/SetMultiCalInfo.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/SetMultiCalInfo.bin \
-    vendor/samsung/a13/proprietary/vendor/firmware/SoundBoosterParam.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/SoundBoosterParam.bin \
     vendor/samsung/a13/proprietary/vendor/firmware/abov/a96t396_a13_main.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/abov/a96t396_a13_main.bin \
     vendor/samsung/a13/proprietary/vendor/firmware/abov/a96t396_a14_main.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/abov/a96t396_a14_main.bin \
-    vendor/samsung/a13/proprietary/vendor/firmware/abox_tplg.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/abox_tplg.bin \
-    vendor/samsung/a13/proprietary/vendor/firmware/abox_tplg.conf:$(TARGET_COPY_OUT_VENDOR)/firmware/abox_tplg.conf \
-    vendor/samsung/a13/proprietary/vendor/firmware/aw882xx_pid_2055a_acf.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/aw882xx_pid_2055a_acf.bin \
     vendor/samsung/a13/proprietary/vendor/firmware/aw882xx_pid_2055b_acf.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/aw882xx_pid_2055b_acf.bin \
-    vendor/samsung/a13/proprietary/vendor/firmware/calliope_dram.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/calliope_dram.bin \
-    vendor/samsung/a13/proprietary/vendor/firmware/calliope_dram_2.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/calliope_dram_2.bin \
-    vendor/samsung/a13/proprietary/vendor/firmware/calliope_sram.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/calliope_sram.bin \
-    vendor/samsung/a13/proprietary/vendor/firmware/calliope_sram_2.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/calliope_sram_2.bin \
     vendor/samsung/a13/proprietary/vendor/firmware/dual_cal_wide_sub.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/dual_cal_wide_sub.bin \
     vendor/samsung/a13/proprietary/vendor/firmware/dual_cal_wide_swide.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/dual_cal_wide_swide.bin \
     vendor/samsung/a13/proprietary/vendor/firmware/ft8720_a14.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/ft8720_a14.bin \
@@ -86,15 +29,10 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/a13/proprietary/vendor/firmware/ili7807_a14.hex:$(TARGET_COPY_OUT_VENDOR)/firmware/ili7807_a14.hex \
     vendor/samsung/a13/proprietary/vendor/firmware/is_lib.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/is_lib.bin \
     vendor/samsung/a13/proprietary/vendor/firmware/is_rta.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/is_rta.bin \
-    vendor/samsung/a13/proprietary/vendor/firmware/listenbackeffect.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/listenbackeffect.bin \
-    vendor/samsung/a13/proprietary/vendor/firmware/mfc_fw.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/mfc_fw.bin \
     vendor/samsung/a13/proprietary/vendor/firmware/nt36672_a14_csot.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/nt36672_a14_csot.bin \
     vendor/samsung/a13/proprietary/vendor/firmware/nt36672_a14_csot_mp.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/nt36672_a14_csot_mp.bin \
     vendor/samsung/a13/proprietary/vendor/firmware/nt36672_a14_tianma.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/nt36672_a14_tianma.bin \
     vendor/samsung/a13/proprietary/vendor/firmware/nt36672_a14_tianma_mp.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/nt36672_a14_tianma_mp.bin \
-    vendor/samsung/a13/proprietary/vendor/firmware/os.checked.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/os.checked.bin \
-    vendor/samsung/a13/proprietary/vendor/firmware/rxse.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/rxse.bin \
-    vendor/samsung/a13/proprietary/vendor/firmware/sb_others.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/sb_others.bin \
     vendor/samsung/a13/proprietary/vendor/firmware/sensorhub/shub_nacho_a13.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/sensorhub/shub_nacho_a13.bin \
     vendor/samsung/a13/proprietary/vendor/firmware/setfile_gc02m1.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/setfile_gc02m1.bin \
     vendor/samsung/a13/proprietary/vendor/firmware/setfile_gc02m1_macro.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/setfile_gc02m1_macro.bin \
@@ -121,163 +59,33 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/a13/proprietary/vendor/firmware/tsp_novatek/nt36672_a13_tianma.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/tsp_novatek/nt36672_a13_tianma.bin \
     vendor/samsung/a13/proprietary/vendor/firmware/tsp_novatek/nt36672_a13_tianma_mp.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/tsp_novatek/nt36672_a13_tianma_mp.bin \
     vendor/samsung/a13/proprietary/vendor/firmware/tsp_ovt/td4375_a13_boe.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/tsp_ovt/td4375_a13_boe.bin \
-    vendor/samsung/a13/proprietary/vendor/firmware/txse1.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/txse1.bin \
-    vendor/samsung/a13/proprietary/vendor/firmware/txse2.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/txse2.bin \
-    vendor/samsung/a13/proprietary/vendor/firmware/wifi/hydra_config.sdb:$(TARGET_COPY_OUT_VENDOR)/firmware/wifi/hydra_config.sdb \
-    vendor/samsung/a13/proprietary/vendor/firmware/wifi/mx140.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/wifi/mx140.bin \
-    vendor/samsung/a13/proprietary/vendor/firmware/wifi/mx140/build_id.txt:$(TARGET_COPY_OUT_VENDOR)/firmware/wifi/mx140/build_id.txt \
-    vendor/samsung/a13/proprietary/vendor/firmware/wifi/mx140/debug/common/log-strings.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/wifi/mx140/debug/common/log-strings.bin \
-    vendor/samsung/a13/proprietary/vendor/firmware/wifi/mx140_bt.hcf:$(TARGET_COPY_OUT_VENDOR)/firmware/wifi/mx140_bt.hcf \
-    vendor/samsung/a13/proprietary/vendor/firmware/wifi/mx140_common.hcf:$(TARGET_COPY_OUT_VENDOR)/firmware/wifi/mx140_common.hcf \
-    vendor/samsung/a13/proprietary/vendor/firmware/wifi/mx140_t.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/wifi/mx140_t.bin \
-    vendor/samsung/a13/proprietary/vendor/firmware/wifi/mx140_t/build_id.txt:$(TARGET_COPY_OUT_VENDOR)/firmware/wifi/mx140_t/build_id.txt \
-    vendor/samsung/a13/proprietary/vendor/firmware/wifi/mx140_t/debug/common/log-strings.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/wifi/mx140_t/debug/common/log-strings.bin \
-    vendor/samsung/a13/proprietary/vendor/firmware/wifi/mx140_t_wlan.hcf:$(TARGET_COPY_OUT_VENDOR)/firmware/wifi/mx140_t_wlan.hcf \
-    vendor/samsung/a13/proprietary/vendor/firmware/wifi/mx140_t_wlan_t.hcf:$(TARGET_COPY_OUT_VENDOR)/firmware/wifi/mx140_t_wlan_t.hcf \
-    vendor/samsung/a13/proprietary/vendor/firmware/wifi/mx140_wlan.hcf:$(TARGET_COPY_OUT_VENDOR)/firmware/wifi/mx140_wlan.hcf \
-    vendor/samsung/a13/proprietary/vendor/firmware/wifi/mx140_wlan_sw.hcf:$(TARGET_COPY_OUT_VENDOR)/firmware/wifi/mx140_wlan_sw.hcf \
-    vendor/samsung/a13/proprietary/vendor/firmware/wifi/mx140_wlan_t.hcf:$(TARGET_COPY_OUT_VENDOR)/firmware/wifi/mx140_wlan_t.hcf \
-    vendor/samsung/a13/proprietary/vendor/firmware/wifi/mx140_wlan_t_sw.hcf:$(TARGET_COPY_OUT_VENDOR)/firmware/wifi/mx140_wlan_t_sw.hcf \
-    vendor/samsung/a13/proprietary/vendor/firmware/wifi/platform.txt:$(TARGET_COPY_OUT_VENDOR)/firmware/wifi/platform.txt \
-    vendor/samsung/a13/proprietary/vendor/firmware/wifi/slsi_reg_database.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/wifi/slsi_reg_database.bin \
-    vendor/samsung/a13/proprietary/vendor/tee/00000000-0000-0000-0000-000000534b4d:$(TARGET_COPY_OUT_VENDOR)/tee/00000000-0000-0000-0000-000000534b4d \
-    vendor/samsung/a13/proprietary/vendor/tee/00000000-0000-0000-0000-0053545354ab:$(TARGET_COPY_OUT_VENDOR)/tee/00000000-0000-0000-0000-0053545354ab \
-    vendor/samsung/a13/proprietary/vendor/tee/00000000-0000-0000-0000-00575644524d:$(TARGET_COPY_OUT_VENDOR)/tee/00000000-0000-0000-0000-00575644524d \
     vendor/samsung/a13/proprietary/vendor/tee/00000000-0000-0000-0000-46494e474552:$(TARGET_COPY_OUT_VENDOR)/tee/00000000-0000-0000-0000-46494e474552 \
-    vendor/samsung/a13/proprietary/vendor/tee/00000000-0000-0000-0000-4662436b6d52:$(TARGET_COPY_OUT_VENDOR)/tee/00000000-0000-0000-0000-4662436b6d52 \
     vendor/samsung/a13/proprietary/vendor/tee/00000000-0000-0000-0000-474154454b45:$(TARGET_COPY_OUT_VENDOR)/tee/00000000-0000-0000-0000-474154454b45 \
-    vendor/samsung/a13/proprietary/vendor/tee/00000000-0000-0000-0000-4b45594d5354:$(TARGET_COPY_OUT_VENDOR)/tee/00000000-0000-0000-0000-4b45594d5354 \
-    vendor/samsung/a13/proprietary/vendor/tee/00000000-0000-0000-0000-505256544545:$(TARGET_COPY_OUT_VENDOR)/tee/00000000-0000-0000-0000-505256544545 \
-    vendor/samsung/a13/proprietary/vendor/tee/00000000-0000-0000-0000-5345435f4652:$(TARGET_COPY_OUT_VENDOR)/tee/00000000-0000-0000-0000-5345435f4652 \
-    vendor/samsung/a13/proprietary/vendor/tee/00000000-0000-0000-0000-564c544b5052:$(TARGET_COPY_OUT_VENDOR)/tee/00000000-0000-0000-0000-564c544b5052 \
-    vendor/samsung/a13/proprietary/vendor/tee/00000000-0000-0000-0000-656e676d6f64:$(TARGET_COPY_OUT_VENDOR)/tee/00000000-0000-0000-0000-656e676d6f64 \
-    vendor/samsung/a13/proprietary/vendor/tee/00000000-0000-0000-0000-6b6e78677564:$(TARGET_COPY_OUT_VENDOR)/tee/00000000-0000-0000-0000-6b6e78677564 \
-    vendor/samsung/a13/proprietary/vendor/tee/driver/00000000-0000-0000-0000-494363447256:$(TARGET_COPY_OUT_VENDOR)/tee/driver/00000000-0000-0000-0000-494363447256 \
-    vendor/samsung/a13/proprietary/vendor/tee/driver/00000000-0000-0000-0000-564c544b4456:$(TARGET_COPY_OUT_VENDOR)/tee/driver/00000000-0000-0000-0000-564c544b4456
+    vendor/samsung/a13/proprietary/vendor/tee/00000000-0000-0000-0000-4b45594d5354:$(TARGET_COPY_OUT_VENDOR)/tee/00000000-0000-0000-0000-4b45594d5354
 
 PRODUCT_PACKAGES += \
-    libSecC2ComponentStore \
-    libcodec2_soft_ac4dec \
-    libcodec2_soft_common_sec \
-    libcodec2_soft_eac3dec \
-    libdeccfg \
-    samsung.software.media.c2@1.0-service \
-    libGLES_mali \
-    audio.primary.default \
     camera.s5e3830 \
-    vulkan.mali \
-    libBeauty_v4.camera.samsung \
-    libDualCamBokehCapture.camera.samsung \
-    libFace_Landmark_API.camera.samsung \
-    libHprFace_GAE_api.camera.samsung \
-    libHpr_RecGAE_cvFeature_v1.0.camera.samsung \
-    libLocalTM_capture_core.camera.samsung \
-    libLocalTM_wrapper.camera.samsung \
-    libOpenCL_stock \
-    libOpenCv.camera.samsung \
-    libSEF.quram \
-    libbeautyshot.arcsoft \
-    libbt-vendor_stock \
-    libcsc_sec \
-    libdisplayaiqe \
-    libegis_fp_normal_sensor_test \
-    libexifa.camera.samsung \
     libexynoscamera3 \
     libexynoscamera_plugin \
     libexynoscamera_plugin_utils \
     libexynoscamera_tdnr_plugin \
-    libexynosscaler_sec \
-    libface_landmark_lite.arcsoft \
-    libfloatingfeature \
-    libgf_in_system_lib \
-    libheifcapture \
-    libhwjpeg_sec \
-    libimagecodec_native.quram \
-    liblivefocus_preview_engine \
-    liblivefocus_preview_interface \
     libmfb \
-    libmpbase \
-    libpadm \
-    libphotohdr \
-    libqfp_sensortest \
     libremosaic_wrapper \
-    libsavscmn \
-    libsavsvc \
-    libsecaudioinfo \
-    libsecnativefeature \
     libsecril-client \
-    libsehbluetooth_audio_session_aidl \
     libsemnativecarrierfeature \
-    libsensorlistener \
-    libsensorndkbridge_sec \
-    libsfp_teegw \
-    libsimba.media.samsung \
-    libskhynix_q2b_5022Q_shared \
-    libstagefright_foundation_vendor \
     libsynaFpSensorTestNwd \
-    libteecl \
-    libtinyalsa_sec \
-    libuniapi \
-    libuniplugin \
-    libvideobeauty.arcsoft \
-    libvideobeauty_interface \
     libwrappergps \
-    sensors.grip \
     sensors.inputvirtual \
-    sensors.sensorhub \
-    libaudioeffectoffload \
-    libaudiosaplus_sec \
-    libprofileparamstorage \
-    libsecaudiocoreutils \
-    libspatializerparamstorage \
-    libswdap \
-    lib_SoundAlive_AlbumArt_ver105 \
     lib_SoundAlive_play_plus_ver400 \
-    lib_SoundBooster_ver1100 \
-    vendor.samsung.hardware.bluetooth.audio-V2-ndk \
-    vendor.samsung.hardware.bluetooth.audio-impl \
-    vendor.samsung.hardware.thermal@1.0 \
     libbauthserver \
     libbauthtzcommon \
-    android.hardware.gnss@2.1-impl_stock \
-    camera.unihal.default \
-    libsecaudiohal_aidl \
     libSemDataProps \
     libSemTelephonyProps \
-    lib_samsung_profiler \
-    libdlrmsc \
-    libdualcam_refocus_image \
-    libdualcam_refocus_video \
-    libengmode_client \
-    libfocuspeaking \
-    libfocuspeaking.uniplugin@1.0 \
-    libformatConverter.unifunc \
-    libhigh_dynamic_range_bokeh \
-    libimgproc_sw.unifunc@common \
-    liboemcrypto \
-    libomp_vendor \
-    libremosaiclib \
     libril_sem \
-    libsamsungcamerahal \
-    libsamsungcamerahalutils \
-    libsamsungcamerahwl_impl \
-    libscaler_hw.unifunc \
-    libscaler_sw.unifunc \
     libsec-ril-impl \
     libsec2lsi_conversion \
     libskeymint10device \
     libskeymint_cli \
-    libvkmanager_vendor \
-    unihal_android \
-    unihal_cutils \
-    unihal_entry \
-    unihal_filter_unit \
-    unihal_main \
-    unihal_scenario \
-    unihal_uniplugin@1.0 \
-    vendor.samsung.hardware.audio-V1-ndk \
-    vendor.samsung.hardware.camera.device-V1-ndk \
-    vendor.samsung.hardware.camera.provider-V1-ndk \
     vendor.samsung.hardware.keymint-V2-ndk \
     vendor.samsung.hardware.radio-V1-ndk \
     vendor.samsung.hardware.radio.bridge-V1-ndk \
@@ -285,27 +93,8 @@ PRODUCT_PACKAGES += \
     vendor.samsung.hardware.radio.data-V1-ndk \
     vendor.samsung.hardware.radio.messaging-V1-ndk \
     vendor.samsung.hardware.radio.sim-V1-ndk \
-    vendor.samsung.hardware.security.fkeymaster-V1-ndk \
-    vendor.samsung.hardware.security.widevine.keyprov-V1-ndk \
-    com.google.android.widevine.nonupdatable \
-    com.samsung.android.camera.unihal.signed \
-    secaudiohalaidl_manifest.xml \
-    vendor.samsung.hardware.camera.provider-service.xml \
     vendor.samsung.hardware.radio.exclude.slsi.xml \
     vendor.samsung.hardware.radio_manifest_2_33.xml \
-    vendor.samsung.hardware.security.fkeymaster-service.xml \
-    vendor.samsung.hardware.security.widevine.keyprov-service.xml \
     vendor.samsung.hardware.sehradio_manifest_2_33.xml \
     android.hardware.security.keymint-service.samsung \
-    gps \
-    gpsd \
-    macloader \
-    rild \
-    secaudiohalaidl \
-    vendor.samsung.hardware.camera.provider-service_64 \
-    vendor.samsung.hardware.security.widevine.keyprov-service \
-    tzdaemon \
-    tzts_daemon \
-    vendor.samsung.hardware.security.fkeymaster-service \
-    wlbtd \
-    wvkprov
+    rild
