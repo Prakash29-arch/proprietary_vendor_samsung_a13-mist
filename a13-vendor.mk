@@ -77,8 +77,8 @@ PRODUCT_PACKAGES += \
     sensors.inputvirtual \
     libbauthserver \
     libbauthtzcommon \
-    libSemDataProps \
-    libSemTelephonyProps \
+    libVendorSemDataProps \
+    libVendorSemTelephonyProps \
     libsec-ril-impl \
     libsec2lsi_conversion \
     libskeymint10device \
